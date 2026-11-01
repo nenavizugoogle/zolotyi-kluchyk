@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головна — Золотий ключик</title>
+  <meta name="description" content="Перукарня «Золотий ключик» у Києві: стрижки, фарбування, укладка та онлайн-запис.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">Золотий ключик</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="services.html">Послуги та ціни</a></li>
+          <li><a href="masters.html">Майстри</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти та запис</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="contacts.html#booking">Записатися</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <h1>Ваш ідеальний образ починається тут</h1>
+          <p class="lead">Перукарня «Золотий ключик» — досвідчені майстри, затишна атмосфера і зручний онлайн-запис на будь-який зручний для вас час.</p>
+          <p><a class="btn" href="contacts.html#booking">Записатися онлайн</a> <a class="btn btn--ghost" href="services.html">Послуги та ціни</a></p>
+        </div>
+        <img src="images/hero.webp" alt="Світлий просторий зал перукарні з підсвіченими дзеркалами та кріслами для клієнтів" width="500" height="334" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="benefits" aria-labelledby="why">
+      <div class="container">
+        <h2 id="why">Чому обирають нас</h2>
+        <ul class="benefits__list">
+          <li><strong>8+ років</strong> досвіду на ринку</li>
+          <li><strong>Сертифіковані</strong> майстри салону</li>
+          <li><strong>Онлайн-запис</strong> 24/7 без дзвінків</li>
+          <li><strong>Преміальна</strong> косметика та засоби</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="serv">
+      <div class="container">
+        <h2 id="serv">Популярні послуги</h2>
+        <ul class="cards">
+          <li><h3>Жіноча стрижка</h3><p>від 350 ₴ · 60 хв</p></li>
+          <li><h3>Чоловіча стрижка</h3><p>від 250 ₴ · 40 хв</p></li>
+          <li><h3>Оформлення бороди</h3><p>від 200 ₴ · 30 хв</p></li>
+          <li><h3>Дитяча стрижка</h3><p>від 300 ₴ · 45 хв</p></li>
+          <li><h3>Фарбування</h3><p>від 900 ₴ · 120 хв</p></li>
+          <li><h3>Укладка</h3><p>від 400 ₴ · 45 хв</p></li>
+        </ul>
+        <p><a href="services.html">Усі послуги та ціни →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="how">
+      <div class="container">
+        <h2 id="how">Як записатися</h2>
+        <ol class="steps">
+          <li>Оберіть послугу та майстра.</li>
+          <li>Вкажіть зручні дату й час.</li>
+          <li>Залиште ім’я та номер телефону.</li>
+          <li>Отримайте підтвердження запису.</li>
+        </ol>
+        <p><a class="btn" href="contacts.html#booking">Перейти до запису</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <section aria-labelledby="f-brand">
+        <h2 id="f-brand">Золотий ключик</h2>
+        <p>Ваш стиль — наша турбота.</p>
+      </section>
+      <nav aria-label="Навігація у футері">
+        <h2>Сторінки</h2>
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="services.html">Послуги та ціни</a></li>
+          <li><a href="masters.html">Майстри</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти та запис</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="f-contacts">
+        <h2 id="f-contacts">Контакти</h2>
+        <address>
+          м. Київ, вул. Хрещатик, 1<br>
+          <a href="tel:+380441234567">+380 44 123 45 67</a><br>
+          <a href="mailto:hello@zolotyi-kluchyk.example">hello@zolotyi-kluchyk.example</a>
+        </address>
+      </section>
+      <section aria-labelledby="f-social">
+        <h2 id="f-social">Ми в соцмережах</h2>
+        <ul class="social">
+          <li><a href="https://instagram.com/" rel="noopener" target="_blank">Instagram</a></li>
+          <li><a href="https://facebook.com/" rel="noopener" target="_blank">Facebook</a></li>
+          <li><a href="https://t.me/" rel="noopener" target="_blank">Telegram</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="container copyright">© <span id="year">2026</span> Золотий ключик. Навчальний проєкт.</p>
+  </footer>
+</body>
+</html>

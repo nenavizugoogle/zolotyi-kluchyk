@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфоліо — Золотий ключик</title>
+  <meta name="description" content="Приклади робіт перукарні «Золотий ключик».">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">Золотий ключик</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="services.html">Послуги та ціни</a></li>
+          <li><a href="masters.html">Майстри</a></li>
+          <li><a href="portfolio.html" aria-current="page">Портфоліо</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти та запис</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="contacts.html#booking">Записатися</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-title"><div class="container">
+      <h1>Портфоліо</h1>
+      <p class="lead">Приклади наших робіт: укладки, фарбування, чоловічі стрижки та оформлення бороди.</p>
+    </div></div>
+    <section class="section" aria-labelledby="gal">
+      <div class="container">
+        <h2 id="gal">Галерея робіт</h2>
+        <div class="gallery">
+        <figure>
+          <img src="images/portfolio-styling.webp" alt="Вечірня укладка: м’які хвилі" width="290" height="220" loading="lazy">
+          <figcaption>Вечірня укладка: м’які хвилі <span>(Укладка)</span></figcaption>
+        </figure>
+        <figure>
+          <img src="images/portfolio-coloring.webp" alt="Кольорове фарбування" width="290" height="220" loading="lazy">
+          <figcaption>Кольорове фарбування <span>(Фарбування)</span></figcaption>
+        </figure>
+        <figure>
+          <img src="images/portfolio-beard.webp" alt="Оформлення бороди" width="290" height="220" loading="lazy">
+          <figcaption>Оформлення бороди <span>(Чоловічі)</span></figcaption>
+        </figure>
+        <figure>
+          <img src="images/portfolio-mens-cut.webp" alt="Чоловіча стрижка" width="290" height="220" loading="lazy">
+          <figcaption>Чоловіча стрижка <span>(Чоловічі)</span></figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <section aria-labelledby="f-brand">
+        <h2 id="f-brand">Золотий ключик</h2>
+        <p>Ваш стиль — наша турбота.</p>
+      </section>
+      <nav aria-label="Навігація у футері">
+        <h2>Сторінки</h2>
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="services.html">Послуги та ціни</a></li>
+          <li><a href="masters.html">Майстри</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти та запис</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="f-contacts">
+        <h2 id="f-contacts">Контакти</h2>
+        <address>
+          м. Київ, вул. Хрещатик, 1<br>
+          <a href="tel:+380441234567">+380 44 123 45 67</a><br>
+          <a href="mailto:hello@zolotyi-kluchyk.example">hello@zolotyi-kluchyk.example</a>
+        </address>
+      </section>
+      <section aria-labelledby="f-social">
+        <h2 id="f-social">Ми в соцмережах</h2>
+        <ul class="social">
+          <li><a href="https://instagram.com/" rel="noopener" target="_blank">Instagram</a></li>
+          <li><a href="https://facebook.com/" rel="noopener" target="_blank">Facebook</a></li>
+          <li><a href="https://t.me/" rel="noopener" target="_blank">Telegram</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="container copyright">© <span id="year">2026</span> Золотий ключик. Навчальний проєкт.</p>
+  </footer>
+</body>
+</html>

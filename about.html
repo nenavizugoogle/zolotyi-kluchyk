@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про нас — Золотий ключик</title>
+  <meta name="description" content="Історія, цінності та відгуки клієнтів перукарні «Золотий ключик».">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">Золотий ключик</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="services.html">Послуги та ціни</a></li>
+          <li><a href="masters.html">Майстри</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="about.html" aria-current="page">Про нас</a></li>
+          <li><a href="contacts.html">Контакти та запис</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="contacts.html#booking">Записатися</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-title"><div class="container">
+      <h1>Про нас</h1>
+      <p class="lead">Місце, де кожен клієнт відчуває турботу і професійний підхід з першої хвилини.</p>
+    </div></div>
+
+    <section class="section" aria-labelledby="hist">
+      <div class="container about__grid">
+        <div>
+          <h2 id="hist">Наша історія</h2>
+          <p>Перукарня «Золотий ключик» відкрилася у 2018 році з ідеєю створити місце, де кожен клієнт відчуває турботу і професійний підхід. Сьогодні це команда з трьох майстрів, які щодня допомагають сотням клієнтів виглядати й почуватися чудово.</p>
+          <blockquote>«Ми віримо, що гарна стрижка — це турбота, а не просто послуга».</blockquote>
+          <h3>Наші цінності</h3>
+          <ul>
+            <li>Повага до часу клієнта.</li>
+            <li>Чесні та прозорі ціни.</li>
+            <li>Безпека й чистота інструментів.</li>
+            <li>Постійне навчання майстрів.</li>
+          </ul>
+        </div>
+        <img src="images/interior.webp" alt="Інтер’єр салону: робочі місця з підсвіченими дзеркалами та чорними кріслами" width="410" height="259" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="path">
+      <div class="container">
+        <h2 id="path">Наш шлях</h2>
+        <ol class="timeline">
+          <li><time datetime="2018">2018</time> — відкриття салону на Хрещатику.</li>
+          <li><time datetime="2021">2021</time> — запуск розширеного переліку послуг, у тому числі дитячих стрижок.</li>
+          <li><time datetime="2026">2026</time> — запуск сайту з онлайн-записом.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="rev">
+      <div class="container">
+        <h2 id="rev">Відгуки клієнтів</h2>
+        <div class="reviews">
+          <article><h3>Наталія Р.</h3><p class="stars"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">Оцінка 5 з 5</span></p><p>Дуже задоволена стрижкою і фарбуванням, майстри уважні до деталей.</p></article>
+          <article><h3>Дмитро К.</h3><p class="stars"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">Оцінка 5 з 5</span></p><p>Швидко, акуратно, записався онлайн за хвилину. Рекомендую.</p></article>
+          <article><h3>Софія В.</h3><p class="stars"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">Оцінка 5 з 5</span></p><p>Водила доньку на дитячу стрижку — все пройшло спокійно і весело.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <section aria-labelledby="f-brand">
+        <h2 id="f-brand">Золотий ключик</h2>
+        <p>Ваш стиль — наша турбота.</p>
+      </section>
+      <nav aria-label="Навігація у футері">
+        <h2>Сторінки</h2>
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="services.html">Послуги та ціни</a></li>
+          <li><a href="masters.html">Майстри</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти та запис</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="f-contacts">
+        <h2 id="f-contacts">Контакти</h2>
+        <address>
+          м. Київ, вул. Хрещатик, 1<br>
+          <a href="tel:+380441234567">+380 44 123 45 67</a><br>
+          <a href="mailto:hello@zolotyi-kluchyk.example">hello@zolotyi-kluchyk.example</a>
+        </address>
+      </section>
+      <section aria-labelledby="f-social">
+        <h2 id="f-social">Ми в соцмережах</h2>
+        <ul class="social">
+          <li><a href="https://instagram.com/" rel="noopener" target="_blank">Instagram</a></li>
+          <li><a href="https://facebook.com/" rel="noopener" target="_blank">Facebook</a></li>
+          <li><a href="https://t.me/" rel="noopener" target="_blank">Telegram</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="container copyright">© <span id="year">2026</span> Золотий ключик. Навчальний проєкт.</p>
+  </footer>
+</body>
+</html>

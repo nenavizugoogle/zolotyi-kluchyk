@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Майстри — Золотий ключик</title>
+  <meta name="description" content="Майстри перукарні «Золотий ключик»: стиліст-колорист, барбер і стиліст-перукар.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span class="logo__text">Золотий ключик</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav class="site-nav" id="site-nav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="services.html">Послуги та ціни</a></li>
+          <li><a href="masters.html" aria-current="page">Майстри</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти та запис</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="contacts.html#booking">Записатися</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-title"><div class="container">
+      <h1>Наші майстри</h1>
+      <p class="lead">Команда професіоналів, які постійно навчаються та знають усі актуальні тренди.</p>
+    </div></div>
+    <section class="section" aria-label="Список майстрів">
+      <div class="container masters">
+        <article class="master">
+          <img src="images/master-olena.webp" alt="Фото майстра: Олена Коваль" width="216" height="216" loading="lazy">
+          <h2>Олена Коваль</h2>
+          <p class="master__role">Колористка · 8 років досвіду</p>
+          <h3>Спеціалізація</h3>
+          <ul>
+            <li>Фарбування</li>
+            <li>Жіноча стрижка</li>
+            <li>Укладка</li>
+          </ul>
+          <p><a href="contacts.html#booking">Записатися до майстра</a></p>
+        </article>
+        <article class="master">
+          <img src="images/master-ihor.webp" alt="Фото майстра: Ігор Петренко" width="216" height="216" loading="lazy">
+          <h2>Ігор Петренко</h2>
+          <p class="master__role">Барбер · 6 років досвіду</p>
+          <h3>Спеціалізація</h3>
+          <ul>
+            <li>Чоловіча стрижка</li>
+            <li>Оформлення бороди</li>
+            <li>Дитяча стрижка</li>
+          </ul>
+          <p><a href="contacts.html#booking">Записатися до майстра</a></p>
+        </article>
+        <article class="master">
+          <img src="images/master-mariia.webp" alt="Фото майстра: Марія Сидоренко" width="216" height="216" loading="lazy">
+          <h2>Марія Сидоренко</h2>
+          <p class="master__role">Стиліст-перукар · 10 років досвіду</p>
+          <h3>Спеціалізація</h3>
+          <ul>
+            <li>Жіноча стрижка</li>
+            <li>Укладка</li>
+            <li>Дитяча стрижка</li>
+          </ul>
+          <p><a href="contacts.html#booking">Записатися до майстра</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <section aria-labelledby="f-brand">
+        <h2 id="f-brand">Золотий ключик</h2>
+        <p>Ваш стиль — наша турбота.</p>
+      </section>
+      <nav aria-label="Навігація у футері">
+        <h2>Сторінки</h2>
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="services.html">Послуги та ціни</a></li>
+          <li><a href="masters.html">Майстри</a></li>
+          <li><a href="portfolio.html">Портфоліо</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти та запис</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="f-contacts">
+        <h2 id="f-contacts">Контакти</h2>
+        <address>
+          м. Київ, вул. Хрещатик, 1<br>
+          <a href="tel:+380441234567">+380 44 123 45 67</a><br>
+          <a href="mailto:hello@zolotyi-kluchyk.example">hello@zolotyi-kluchyk.example</a>
+        </address>
+      </section>
+      <section aria-labelledby="f-social">
+        <h2 id="f-social">Ми в соцмережах</h2>
+        <ul class="social">
+          <li><a href="https://instagram.com/" rel="noopener" target="_blank">Instagram</a></li>
+          <li><a href="https://facebook.com/" rel="noopener" target="_blank">Facebook</a></li>
+          <li><a href="https://t.me/" rel="noopener" target="_blank">Telegram</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="container copyright">© <span id="year">2026</span> Золотий ключик. Навчальний проєкт.</p>
+  </footer>
+</body>
+</html>
