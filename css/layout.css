@@ -1,0 +1,96 @@
+/* ==========================================================================
+   layout.css — каркас сторінок: контейнер, шапка, сітки Flexbox/Grid.
+   Підхід mobile-first: базові стилі — для телефону, @media (min-width) — для
+   планшета (≥ 768px) та настільного ПК (≥ 1024px).
+   ========================================================================== */
+
+.container { width: min(1200px, 100% - 2 * var(--space-2)); margin-inline: auto; }
+
+/* ---------- Шапка (Flexbox) ---------- */
+.site-header {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+.header__inner {
+  display: flex;
+  flex-wrap: wrap;           /* на телефоні меню переноситься під логотип */
+  align-items: center;
+  gap: var(--space-2);
+  padding-block: 10px;
+}
+.logo { margin-right: auto; }                 /* відштовхує меню та кнопки праворуч */
+.site-nav { display: none; flex-basis: 100%; order: 3; }
+.site-nav.is-open { display: block; }
+.site-nav ul { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
+.btn.header__cta { display: none; }      /* 2 класи — перебиває .btn з components.css */
+
+/* ---------- Секції ---------- */
+.section { padding-block: var(--space-4); }
+.section--alt { background: var(--cream); }
+.page-title { padding-block: var(--space-4); background: var(--cream); border-bottom: 1px solid var(--border); }
+
+/* ---------- Головна: hero та переваги (Grid) ---------- */
+.hero { padding-block: var(--space-4); background: var(--cream); }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); align-items: center; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }          /* Flexbox: ряд кнопок */
+
+.benefits { padding-block: var(--space-3); background: var(--cream-2); }
+.benefits__list { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+
+/* ---------- Сітки карток (Grid + auto-fit: кількість колонок підлаштовується сама) ---------- */
+.cards, .masters, .reviews {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+.cards    { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.masters  { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--space-3); }
+.reviews  { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.gallery  { display: grid; gap: var(--space-2); grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+
+/* ---------- Про нас, Контакти ---------- */
+.about__grid, .contacts__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }   /* minmax(0,1fr): колонка може бути вужчою за вміст — немає горизонтального скролу */
+.contacts__grid { padding-block: var(--space-4); }
+.form__pair { display: flex; gap: 12px; }                      /* Flexbox: дата + час в один ряд */
+.form__pair > * { flex: 1 1 0; min-width: 0; }
+
+/* ---------- Футер ---------- */
+.footer__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-3); }
+.copyright { margin: var(--space-3) auto 0; padding-block: var(--space-2); }
+.social { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+
+/* ==========================================================================
+   ПЛАНШЕТ ≥ 576px
+   ========================================================================== */
+@media (min-width: 576px) {
+  .footer__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ==========================================================================
+   ПЛАНШЕТ ≥ 768px — дворядкові макети (меню ще бургер)
+   ========================================================================== */
+@media (min-width: 768px) {
+  .hero__grid { grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+  .benefits__list { grid-template-columns: repeat(4, 1fr); }
+  .about__grid { grid-template-columns: 1.2fr 1fr; align-items: start; }
+  .section, .contacts__grid { padding-block: var(--space-5); }
+  .page-title, .hero { padding-block: var(--space-5); }
+}
+
+/* ==========================================================================
+   НАСТІЛЬНИЙ ПК ≥ 1024px — повне горизонтальне меню
+   ========================================================================== */
+@media (min-width: 1024px) {
+  .header__inner { flex-wrap: nowrap; gap: var(--space-3); }
+  .site-nav { display: block; flex-basis: auto; order: 0; }
+  .site-nav ul { flex-direction: row; gap: 20px; }
+  .btn.header__cta { display: inline-block; }
+  .contacts__grid { grid-template-columns: minmax(300px, 440px) 1fr; gap: var(--space-5); align-items: start; }
+  .footer__grid { grid-template-columns: repeat(4, 1fr); }
+}
