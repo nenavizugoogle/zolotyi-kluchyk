@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap">
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти до основного вмісту</a>
@@ -21,6 +20,7 @@
         <img src="images/logo.svg" alt="" width="40" height="40">
         <span class="logo__text">Золотий ключик</span>
       </a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Змінити тему"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span class="theme-toggle__text">Змінити тему</span></button>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Відкрити меню"><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span></button>
       <nav class="site-nav" id="site-nav" aria-label="Головна навігація">
         <ul>
@@ -83,6 +83,17 @@
         <p><a class="btn" href="contacts.html#booking">Записатися на послугу</a></p>
       </div>
     </section>
+    <section class="section section--alt" aria-labelledby="faq">
+      <div class="container narrow">
+        <h2 id="faq">Поширені запитання</h2>
+        <h3 class="faq__q"><button class="faq__btn accordion__btn" type="button" aria-expanded="false" aria-controls="faq-1">Як підготуватися до візиту?</button></h3>
+        <div id="faq-1" class="accordion__panel" hidden><p>Достатньо прийти за 5–10 хвилин до початку. Для фарбування не потрібно мити голову напередодні — майстер оцінить стан волосся на місці.</p></div>
+        <h3 class="faq__q"><button class="faq__btn accordion__btn" type="button" aria-expanded="false" aria-controls="faq-2">Чи можна скасувати або перенести запис?</button></h3>
+        <div id="faq-2" class="accordion__panel" hidden><p>Так. Повідомте нас телефоном або листом щонайменше за 3 години до візиту — ми підберемо інший час без жодних штрафів.</p></div>
+        <h3 class="faq__q"><button class="faq__btn accordion__btn" type="button" aria-expanded="false" aria-controls="faq-3">Чи можна прийти з дитиною?</button></h3>
+        <div id="faq-3" class="accordion__panel" hidden><p>Звісно. Дитячі стрижки ми робимо для малюків від 3 років, дорослі можуть залишатися поруч. Найзручніше записатися на вихідні.</p></div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -119,7 +130,9 @@
         </ul>
       </section>
     </div>
+    <p class="container footer__today">Сьогодні: <span id="today"></span> <span class="footer__hint">Клавіші ↑ / ↓ змінюють розмір шрифту, 0 — скидає</span></p>
     <p class="container copyright">© <span id="year">2026</span> Золотий ключик. Навчальний проєкт.</p>
   </footer>
+  <script src="./js/main.js"></script>
 </body>
 </html>

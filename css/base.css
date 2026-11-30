@@ -29,7 +29,34 @@
   --radius: 10px;
   --radius-lg: 12px;
   --shadow: 0 6px 18px rgba(43, 33, 24, .08);
+
+  /* Семантичні змінні теми (їх перевизначає .dark-theme) */
+  --bg: #FFFFFF;             /* фон сторінки */
+  --text: #2B2118;           /* основний текст */
+  --surface: #FFF8F0;        /* фон секцій і карток */
+  --surface-2: #F9F1DA;      /* додатковий фон */
+  --panel: #2B2118;          /* темні панелі: відгуки, шапка таблиці */
+  --invalid-bg: #FFF6F5;     /* фон поля з помилкою */
 }
+
+/* ---------- Темна тема: клас .dark-theme перемикається скриптом (js/main.js) ---------- */
+body.dark-theme {
+  color-scheme: dark;
+  --bg: #17120E;
+  --text: #F3E9DA;
+  --surface: #211A14;
+  --surface-2: #2B2218;
+  --panel: #3A2E22;
+  --gold-dark: #E3BF4F;      /* золотий текст на темному тлі */
+  --bordeaux: #F0B4B4;
+  --muted: #B9AD9C;
+  --border: #4A3D30;
+  --danger: #FF8A80;
+  --ok: #6FD39A;
+  --invalid-bg: #3A1F1D;
+  --shadow: 0 6px 18px rgba(0, 0, 0, .5);
+}
+body.dark-theme img { filter: brightness(.9); }
 
 /* ---------- Скидання ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -43,8 +70,9 @@ html {
 
 body {
   margin: 0;
-  background: var(--white);
-  color: var(--dark);
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color .25s, color .25s;
   font: 400 1rem/1.6 var(--font-base);
 }
 
@@ -69,7 +97,7 @@ blockquote {
   margin: var(--space-3) 0;
   padding: var(--space-2) var(--space-3);
   border-left: 4px solid var(--gold);
-  background: var(--cream);
+  background: var(--surface);
   font-family: var(--font-head);
   font-size: 1.15rem;
 }

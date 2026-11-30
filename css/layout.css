@@ -12,7 +12,7 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  background: var(--white);
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
 }
 .header__inner {
@@ -30,15 +30,15 @@
 
 /* ---------- Секції ---------- */
 .section { padding-block: var(--space-4); }
-.section--alt { background: var(--cream); }
-.page-title { padding-block: var(--space-4); background: var(--cream); border-bottom: 1px solid var(--border); }
+.section--alt { background: var(--surface); }
+.page-title { padding-block: var(--space-4); background: var(--surface); border-bottom: 1px solid var(--border); }
 
 /* ---------- Головна: hero та переваги (Grid) ---------- */
-.hero { padding-block: var(--space-4); background: var(--cream); }
+.hero { padding-block: var(--space-4); background: var(--surface); }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); align-items: center; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }          /* Flexbox: ряд кнопок */
 
-.benefits { padding-block: var(--space-3); background: var(--cream-2); }
+.benefits { padding-block: var(--space-3); background: var(--surface-2); }
 .benefits__list { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
 
 /* ---------- Сітки карток (Grid + auto-fit: кількість колонок підлаштовується сама) ---------- */
